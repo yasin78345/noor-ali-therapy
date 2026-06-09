@@ -1,0 +1,12 @@
+Place the following image files in this folder before building/deploying the site:
+
+  beach.jpg         — the beach/ocean photo (used as the home page hero background)
+  noor.jpg          — Noor's portrait photo (used on Home and About pages)
+  daisies.jpg       — close-up daisy photo (used on Home page approach section)
+  garden-daisies.jpg — daisies in garden photo (used as quote section background)
+  heart-rock.jpg    — heart-shaped rock photo (used on Home page approach section)
+
+Tips:
+  - Recommended width: 1400px or wider for background images, 800px for portraits
+  - Save as .jpg at around 80% quality for a good balance of quality and file size
+  - You can use a free tool like Squoosh (https://squoosh.app) to resize and compress

@@ -1,0 +1,128 @@
+---
+const base = import.meta.env.BASE_URL;
+const year = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <span class="footer__name">Noor Ali</span>
+      <span class="footer__tagline">Psychotherapy &amp; Wellbeing</span>
+      <p class="footer__bio">
+        Bilingual psychosexual, relationship &amp; couples therapist in West London and online.
+        Sessions in English and Arabic.
+      </p>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__heading">Navigate</h4>
+      <nav class="footer__links">
+        <a href={base}>Home</a>
+        <a href={`${base}about`}>About Noor</a>
+        <a href={`${base}services`}>Services</a>
+        <a href={`${base}contact`}>Contact &amp; Booking</a>
+      </nav>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__heading">Contact</h4>
+      <div class="footer__contact">
+        <a href="tel:02045389281">020 4538 9281</a>
+        <span>Ealing, London W5</span>
+        <span>St James&apos;s, London SW1</span>
+        <span>Online sessions available</span>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4 class="footer__heading">Memberships</h4>
+      <div class="footer__memberships">
+        <span>MBACP</span>
+        <span>Registered COSRT</span>
+        <span>NCIP Member</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer__bottom container">
+    <p>&copy; {year} Noor Ali Therapy. All rights reserved.</p>
+    <p class="footer__disclaimer">
+      This site is for information only and does not constitute clinical advice.
+      If you are in crisis, please contact the Samaritans on <strong>116 123</strong>.
+    </p>
+  </div>
+</footer>
+
+<style>
+  .footer {
+    background: var(--c-text);
+    color: rgba(250, 248, 244, 0.75);
+    font-size: 0.88rem;
+    padding-top: 5rem;
+  }
+  .footer__inner {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr 1fr 1fr;
+    gap: 3rem;
+    padding-bottom: 4rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer__name {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    color: var(--c-bg);
+    font-weight: 400;
+    margin-bottom: 0.25rem;
+  }
+  .footer__tagline {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--c-sand);
+    margin-bottom: 1.25rem;
+  }
+  .footer__bio {
+    line-height: 1.7;
+    max-width: 280px;
+  }
+  .footer__heading {
+    font-family: var(--font-sans);
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--c-sand);
+    font-weight: 500;
+    margin-bottom: 1.25rem;
+  }
+  .footer__links,
+  .footer__contact,
+  .footer__memberships {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+  }
+  .footer__links a:hover { color: var(--c-bg); }
+  .footer__contact a     { color: inherit; }
+  .footer__contact a:hover { color: var(--c-bg); }
+  .footer__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 2rem;
+    padding: 1.75rem 0;
+    font-size: 0.78rem;
+    color: rgba(250, 248, 244, 0.4);
+  }
+  .footer__disclaimer { flex: 1; min-width: 280px; }
+
+  @media (max-width: 900px) {
+    .footer__inner {
+      grid-template-columns: 1fr 1fr;
+    }
+    .footer__brand { grid-column: 1 / -1; }
+  }
+  @media (max-width: 560px) {
+    .footer__inner { grid-template-columns: 1fr; }
+  }
+</style>

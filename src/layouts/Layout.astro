@@ -1,0 +1,107 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  canonical?: string;
+}
+
+const {
+  title,
+  description = 'Noor Ali is a bilingual Arabic-English psychosexual, relationship and couples therapist in West London and online. Specialising in trauma, intimacy, and sexual wellbeing.',
+  canonical,
+} = Astro.props;
+
+const base = import.meta.env.BASE_URL;
+const siteUrl = 'https://yasin78345.github.io/noor-ali-therapy';
+const fullTitle = `${title} | Noor Ali — Psychosexual & Relationship Therapist, West London`;
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Noor Ali",
+  "jobTitle": "Psychosexual, Relationship & Couples Therapist",
+  "description": "Bilingual Arabic-English psychosexual, relationship and couples therapist in West London. Specialising in trauma, intimacy, sexual wellbeing, and neurosomatic psychotherapy.",
+  "url": siteUrl,
+  "telephone": "+442045389281",
+  "knowsLanguage": ["en", "ar"],
+  "knowsAbout": [
+    "Psychosexual Therapy",
+    "Relationship Therapy",
+    "Couples Therapy",
+    "Trauma Therapy",
+    "Neurosomatic Psychotherapy",
+    "NARM",
+    "Family Constellations"
+  ],
+  "hasCredential": [
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "MBACP" },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "Registered COSRT" }
+  ],
+  "address": [
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "Overton House",
+      "addressLocality": "Ealing",
+      "addressRegion": "West London",
+      "postalCode": "W5",
+      "addressCountry": "GB"
+    },
+    {
+      "@type": "PostalAddress",
+      "streetAddress": "Buckingham Gate",
+      "addressLocality": "St James's",
+      "addressRegion": "London",
+      "postalCode": "SW1",
+      "addressCountry": "GB"
+    }
+  ],
+  "areaServed": [
+    "West London", "London", "Ealing", "Online"
+  ],
+  "sameAs": []
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content={description} />
+    <meta name="keywords" content="psychosexual therapist London, relationship therapist West London, couples therapist London, bilingual therapist Arabic English, Arabic speaking therapist London, bilingual psychosexual therapist, couples therapy West London, relationship therapy Ealing, trauma therapist West London, Noor Ali therapist" />
+    <meta name="author" content="Noor Ali" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph -->
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical ?? siteUrl} />
+    <meta property="og:locale" content="en_GB" />
+
+    {canonical && <link rel="canonical" href={canonical} />}
+
+    <link rel="icon" type="image/svg+xml" href={`${base}favicon.svg`} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap"
+      rel="stylesheet"
+    />
+    <title>{fullTitle}</title>
+
+    <!-- Structured Data -->
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

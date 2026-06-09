@@ -1,0 +1,315 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout
+  title="About Noor"
+  description="Meet Noor Ali — bilingual Arabic-English psychosexual, relationship and couples therapist in West London. MBACP accredited, Registered COSRT, with 15+ years of therapeutic experience."
+>
+
+  <!-- ── Page Hero ─────────────────────────────────── -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="section-label">About</span>
+      <h1>Warmth, Integrity<br />&amp; <em>Deep Listening</em></h1>
+      <p>
+        Noor Ali is a bilingual Arabic-English psychosexual, relationship and couples therapist
+        based in West London, with over 15 years of therapeutic experience.
+      </p>
+    </div>
+  </section>
+
+  <!-- ── Bio ───────────────────────────────────────── -->
+  <section class="section">
+    <div class="container bio">
+      <div class="bio__image">
+        <img
+          src={`${base}images/noor.jpg`}
+          alt="Noor Ali, Psychotherapist"
+          class="bio__photo"
+        />
+      </div>
+      <div class="bio__text">
+        <span class="section-label">My Story</span>
+        <h2 class="section-title">A Journey Rooted<br />in Healing</h2>
+        <div class="section-divider"></div>
+        <p>
+          I became a therapist because I believe deeply in the human capacity to heal — not in
+          spite of our struggles, but through them. My path has taken me across multiple
+          disciplines, from somatic bodywork and energy healing to psychosexual therapy and trauma
+          treatment, always guided by curiosity and a profound respect for each person&apos;s unique
+          journey.
+        </p>
+        <p>
+          I am a MBACP-accredited psychotherapist and Registered COSRT psychosexual and
+          relationship therapist practising in West London. I have 3 years of formal practice
+          alongside over 15 years of broader therapeutic experience, and I continue to deepen my
+          training in service of the people I work with.
+        </p>
+        <p>
+          My approach is integrative and systemic — drawing from the body, the mind, and the
+          relational field. As a bilingual therapist fluent in both English and Arabic, I am able
+          to work with clients in the language that feels most natural and expressive for them.
+        </p>
+        <p>
+          I offer psychosexual therapy, relationship therapy, and couples counselling to
+          individuals and couples at my West London practice in Ealing and online across the UK.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Qualifications ────────────────────────────── -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="quals-header">
+        <span class="section-label">Training &amp; Credentials</span>
+        <h2 class="section-title">Qualifications</h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="quals-grid">
+        <div class="qual-card">
+          <div class="qual-card__num">01</div>
+          <h4>Neurosomatic Psychotherapy</h4>
+          <p>Body-oriented therapy integrating neuroscience and somatic awareness to address how the nervous system holds and processes experience.</p>
+        </div>
+        <div class="qual-card">
+          <div class="qual-card__num">02</div>
+          <h4>Psychosexual &amp; Relationship Therapy</h4>
+          <p>London Diploma in Psychosexual and Relationship Therapy (Level 7, 2023). Registered with COSRT (College of Sexual &amp; Relationship Therapists).</p>
+        </div>
+        <div class="qual-card">
+          <div class="qual-card__num">03</div>
+          <h4>Trauma (NARM)</h4>
+          <p>Certified in the Neuro-Affective Relational Model — a leading approach to healing developmental and complex trauma.</p>
+        </div>
+        <div class="qual-card">
+          <div class="qual-card__num">04</div>
+          <h4>NLP Coach</h4>
+          <p>Neuro-Linguistic Programming coaching to support mindset shifts, communication patterns, and goal-oriented personal development.</p>
+        </div>
+        <div class="qual-card">
+          <div class="qual-card__num">05</div>
+          <h4>Brennan Integrative Healing</h4>
+          <p>Trained in Brennan Healing Science — an energy-based healing practice that works with the human energy field for holistic wellbeing.</p>
+        </div>
+        <div class="qual-card">
+          <div class="qual-card__num">06</div>
+          <h4>Family Constellations</h4>
+          <p>Facilitation training in systemic Family Constellations work — exploring and healing invisible loyalties and intergenerational dynamics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Memberships ────────────────────────────────── -->
+  <section class="section">
+    <div class="container memberships">
+      <div class="memberships__text">
+        <span class="section-label">Professional Memberships</span>
+        <h2 class="section-title">Accredited &amp; Regulated</h2>
+        <div class="section-divider"></div>
+        <p class="section-body">
+          Noor holds active professional memberships with leading UK therapy and counselling bodies,
+          ensuring adherence to the highest ethical and clinical standards.
+        </p>
+      </div>
+      <div class="memberships__badges">
+        <div class="badge-card">
+          <h4>MBACP</h4>
+          <p>Member, British Association for Counselling &amp; Psychotherapy</p>
+        </div>
+        <div class="badge-card">
+          <h4>Reg. COSRT</h4>
+          <p>Registered Psychosexual &amp; Relationship Therapist, College of Sexual &amp; Relationship Therapists</p>
+        </div>
+        <div class="badge-card">
+          <h4>NCIP</h4>
+          <p>National Council of Integrative Psychotherapists Member (since 2022)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Practical Info ─────────────────────────────── -->
+  <section class="section section-alt">
+    <div class="container practical">
+      <div class="practical__item">
+        <div class="practical__icon">&#127757;</div>
+        <h4>Languages</h4>
+        <p>Sessions are available in English and Arabic.</p>
+      </div>
+      <div class="practical__item">
+        <div class="practical__icon">&#128205;</div>
+        <h4>Locations</h4>
+        <p>
+          Overton House, Ealing, London W5<br />
+          Buckingham Gate, St James&apos;s, London
+        </p>
+      </div>
+      <div class="practical__item">
+        <div class="practical__icon">&#128187;</div>
+        <h4>Online Sessions</h4>
+        <p>Secure video sessions available for clients anywhere in the UK.</p>
+      </div>
+      <div class="practical__item">
+        <div class="practical__icon">&#128467;</div>
+        <h4>Free Consultation</h4>
+        <p>A complimentary 15-minute call to answer your questions before we begin.</p>
+      </div>
+      <div class="practical__item">
+        <div class="practical__icon">&#128176;</div>
+        <h4>Fees</h4>
+        <p>Please get in touch for current session fees. Payment by bank transfer, cash, or PayPal.</p>
+      </div>
+      <div class="practical__item">
+        <div class="practical__icon">&#128101;</div>
+        <h4>Client Groups</h4>
+        <p>Individuals (teens through elders), couples, and group work.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ───────────────────────────────────────── -->
+  <section class="section-sm">
+    <div class="container about-cta">
+      <h2>Take the First Step</h2>
+      <p>
+        Reaching out takes courage. I&apos;m here to make it as easy as possible.
+        Book a free 15-minute consultation to see if we&apos;re a good fit.
+      </p>
+      <a href={`${base}contact`} class="btn btn-primary">Book Now</a>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  .page-hero h1 em { font-style: italic; font-weight: 300; }
+
+  /* ── Bio ─────────────────────── */
+  .bio {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .bio__photo {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 24px 64px rgba(44,36,23,0.14);
+  }
+  .bio__text p { color: var(--c-text-mid); margin-bottom: 1.2rem; }
+
+  /* ── Qualifications ──────────── */
+  .quals-header { max-width: 560px; margin-bottom: 3rem; }
+  .quals-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .qual-card {
+    background: var(--c-white);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-md);
+    padding: 2rem 1.75rem;
+  }
+  .qual-card__num {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    color: var(--c-border);
+    font-weight: 300;
+    line-height: 1;
+    margin-bottom: 1rem;
+  }
+  .qual-card h4 {
+    font-size: 1rem;
+    margin-bottom: 0.75rem;
+    color: var(--c-text);
+  }
+  .qual-card p {
+    font-size: 0.88rem;
+    color: var(--c-text-mid);
+    line-height: 1.7;
+  }
+
+  /* ── Memberships ─────────────── */
+  .memberships {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .memberships__badges {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.25rem;
+  }
+  .badge-card {
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-md);
+    padding: 1.75rem 1.5rem;
+    text-align: center;
+  }
+  .badge-card h4 {
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+    color: var(--c-sage-dark);
+    margin-bottom: 0.5rem;
+  }
+  .badge-card p {
+    font-size: 0.8rem;
+    color: var(--c-text-mid);
+    line-height: 1.6;
+  }
+
+  /* ── Practical ───────────────── */
+  .practical {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  .practical__item {
+    padding: 2rem;
+    background: var(--c-white);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-md);
+  }
+  .practical__icon {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+  }
+  .practical__item h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+  }
+  .practical__item p {
+    font-size: 0.88rem;
+    color: var(--c-text-mid);
+    line-height: 1.7;
+  }
+
+  /* ── About CTA ───────────────── */
+  .about-cta { max-width: 560px; }
+  .about-cta h2 { margin-bottom: 1rem; }
+  .about-cta p  { color: var(--c-text-mid); margin-bottom: 2rem; }
+
+  /* ── Responsive ──────────────── */
+  @media (max-width: 960px) {
+    .bio         { grid-template-columns: 1fr; }
+    .bio__image  { max-width: 400px; }
+    .quals-grid  { grid-template-columns: 1fr 1fr; }
+    .memberships { grid-template-columns: 1fr; }
+    .memberships__badges { grid-template-columns: 1fr 1fr 1fr; }
+    .practical   { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 620px) {
+    .quals-grid  { grid-template-columns: 1fr; }
+    .memberships__badges { grid-template-columns: 1fr; }
+    .practical   { grid-template-columns: 1fr; }
+  }
+</style>

@@ -1,0 +1,501 @@
+---
+import Layout from '../layouts/Layout.astro';
+const base = import.meta.env.BASE_URL;
+---
+
+<Layout
+  title="Home"
+  description="Noor Ali is a bilingual Arabic-English psychosexual, relationship and couples therapist in West London (Ealing) and online. Trauma-informed, integrative therapy for individuals and couples."
+>
+
+  <!-- ── Hero ──────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img src={`${base}images/beach.jpg`} alt="" aria-hidden="true" class="hero__img" />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="container hero__content">
+      <span class="hero__label">West London &amp; Online</span>
+      <h1 class="hero__heading">
+        A Space to<br />
+        <em>Heal, Connect</em><br />
+        &amp; Grow
+      </h1>
+      <p class="hero__subtext">
+        Bilingual psychosexual, relationship &amp; couples therapy in West London and online —
+        in English and Arabic. You don&apos;t have to navigate this alone.
+      </p>
+      <div class="hero__actions">
+        <a href={`${base}contact`} class="btn btn-primary">Book a Free Consultation</a>
+        <a href={`${base}about`} class="btn btn-outline-white">Meet Noor</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── Welcome ───────────────────────────────────── -->
+  <section class="section">
+    <div class="container welcome">
+      <div class="welcome__text">
+        <span class="section-label">Welcome</span>
+        <h2 class="section-title">You Are in the Right Place</h2>
+        <div class="section-divider"></div>
+        <p class="section-body">
+          I&apos;m Noor Ali, a bilingual psychosexual and relationship therapist based in
+          West London (Ealing). With over 15 years of therapeutic experience, I offer a warm,
+          integrative, and trauma-informed space for individuals and couples — in English and Arabic.
+        </p>
+        <p class="section-body" style="margin-top:1rem;">
+          As a bilingual Arabic-English therapist, I work with clients from all backgrounds,
+          both in person at my West London practice and online across the UK.
+          Every person carries a unique history, and I meet you exactly where you are.
+        </p>
+        <a href={`${base}about`} class="link-arrow">About Noor &rarr;</a>
+      </div>
+      <div class="welcome__image">
+        <img
+          src={`${base}images/noor.jpg`}
+          alt="Noor Ali, Psychotherapist"
+          class="welcome__photo"
+        />
+        <div class="welcome__image-badge">
+          <span class="badge-num">15+</span>
+          <span class="badge-text">Years of<br />Therapeutic<br />Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Services ──────────────────────────────────── -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="services-header">
+        <span class="section-label">What I Offer</span>
+        <h2 class="section-title">Areas of Support</h2>
+        <div class="section-divider"></div>
+        <p class="section-body">
+          Drawing from a rich range of modalities, I tailor each session to what you need —
+          working with mind, body, and spirit in an integrated way.
+        </p>
+      </div>
+      <div class="services-grid">
+        <article class="card service-card">
+          <div class="service-card__icon">&#9685;</div>
+          <h3>Individual Therapy</h3>
+          <p>
+            A confidential, supportive space to explore trauma, anxiety, depression, identity,
+            life transitions, and more — at your own pace.
+          </p>
+          <a href={`${base}services`} class="link-arrow">Learn more &rarr;</a>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__icon">&#10052;</div>
+          <h3>Relationships &amp; Couples</h3>
+          <p>
+            Navigating conflict, rebuilding connection, working through infidelity, attachment
+            patterns, and the complexities of intimacy together.
+          </p>
+          <a href={`${base}services`} class="link-arrow">Learn more &rarr;</a>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__icon">&#9762;</div>
+          <h3>Psychosexual Therapy</h3>
+          <p>
+            A non-judgmental space to address sexual health, desire, identity, shame, dysfunction,
+            and body image with care and sensitivity.
+          </p>
+          <a href={`${base}services`} class="link-arrow">Learn more &rarr;</a>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__icon">&#10024;</div>
+          <h3>Trauma &amp; NARM</h3>
+          <p>
+            Gentle, body-oriented trauma work using the Neuro-Affective Relational Model —
+            addressing developmental trauma at its roots.
+          </p>
+          <a href={`${base}services`} class="link-arrow">Learn more &rarr;</a>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__icon">&#9670;</div>
+          <h3>Brennan Healing Science</h3>
+          <p>
+            An energy-based healing modality that works with the human energy field to support
+            physical, emotional, and spiritual wellbeing.
+          </p>
+          <a href={`${base}services`} class="link-arrow">Learn more &rarr;</a>
+        </article>
+        <article class="card service-card">
+          <div class="service-card__icon">&#9787;</div>
+          <h3>Family Constellations</h3>
+          <p>
+            A systemic approach that reveals and resolves hidden family dynamics that may be
+            influencing your relationships and wellbeing today.
+          </p>
+          <a href={`${base}services`} class="link-arrow">Learn more &rarr;</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Quote ─────────────────────────────────────── -->
+  <section class="section quote-section">
+    <div class="quote-section__bg">
+      <img src={`${base}images/garden-daisies.jpg`} alt="" aria-hidden="true" class="quote-section__img" />
+      <div class="quote-section__overlay"></div>
+    </div>
+    <div class="container quote-section__content">
+      <blockquote class="quote">
+        <p>
+          &ldquo;I value that each client comes with a unique history. I meet you where you are
+          and work in an integrated and systemic way.&rdquo;
+        </p>
+        <cite>&mdash; Noor Ali</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ── Approach Snippets ──────────────────────────── -->
+  <section class="section">
+    <div class="container approach">
+      <div class="approach__image">
+        <img src={`${base}images/daisies.jpg`} alt="White daisies" class="approach__img" />
+        <img src={`${base}images/heart-rock.jpg`} alt="Heart-shaped rock" class="approach__img approach__img--offset" />
+      </div>
+      <div class="approach__text">
+        <span class="section-label">My Approach</span>
+        <h2 class="section-title">Integrated, Systemic &amp; Trauma-Informed</h2>
+        <div class="section-divider"></div>
+        <p class="section-body">
+          I draw from a wide range of evidence-based and body-centred modalities — including
+          Neurosomatic therapy, NARM, attachment theory, gestalt, and energy psychology — to
+          create a genuinely personalised experience.
+        </p>
+        <p class="section-body" style="margin-top:1rem;">
+          Whether you are navigating trauma, relationship difficulties, sexual concerns, or simply
+          a desire to understand yourself more deeply, my work is always led by your needs.
+        </p>
+        <div class="approach__tags">
+          <span>Trauma-Informed</span>
+          <span>Somatic</span>
+          <span>Attachment-Based</span>
+          <span>Integrative</span>
+          <span>Person-Centred</span>
+          <span>Transpersonal</span>
+          <span>Bilingual: English &amp; Arabic</span>
+          <span>West London &amp; Online</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CTA ───────────────────────────────────────── -->
+  <section class="section-sm section-alt cta-section">
+    <div class="container cta-section__inner">
+      <div>
+        <h2>Ready to Begin?</h2>
+        <p>
+          I offer a free 15-minute phone consultation — a chance to ask questions
+          and see if we&apos;re a good fit before committing.
+        </p>
+      </div>
+      <a href={`${base}contact`} class="btn btn-primary">Get in Touch</a>
+    </div>
+  </section>
+
+</Layout>
+
+<style>
+  /* ── Hero ────────────────────── */
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+  }
+  .hero__bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+  .hero__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+  }
+  .hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(20, 14, 8, 0.65) 0%,
+      rgba(30, 22, 12, 0.40) 60%,
+      rgba(20, 14, 8, 0.3) 100%
+    );
+  }
+  .hero__content {
+    position: relative;
+    padding-top: var(--nav-height);
+    max-width: 680px;
+    color: var(--c-white);
+  }
+  .hero__label {
+    display: inline-block;
+    font-size: 0.72rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--c-sand);
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+  }
+  .hero__heading {
+    font-family: var(--font-serif);
+    font-size: clamp(3rem, 6vw, 5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--c-white);
+    margin-bottom: 1.5rem;
+  }
+  .hero__heading em {
+    font-style: italic;
+    font-weight: 300;
+    color: rgba(250,240,220,0.9);
+  }
+  .hero__subtext {
+    font-size: 1.05rem;
+    color: rgba(250,248,244,0.82);
+    max-width: 480px;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+  }
+  .hero__actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .hero__scroll {
+    position: absolute;
+    bottom: 2.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: rgba(250,248,244,0.5);
+    font-size: 0.65rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+  .hero__scroll-line {
+    width: 1px;
+    height: 48px;
+    background: linear-gradient(to bottom, rgba(255,255,255,0.5), transparent);
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.4; transform: scaleY(1); }
+    50%       { opacity: 1;   transform: scaleY(0.5); transform-origin: top; }
+  }
+
+  /* ── Welcome ─────────────────── */
+  .welcome {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .welcome__image {
+    position: relative;
+  }
+  .welcome__photo {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 24px 64px rgba(44,36,23,0.16);
+  }
+  .welcome__image-badge {
+    position: absolute;
+    bottom: -1.5rem;
+    left: -1.5rem;
+    background: var(--c-white);
+    border: 1px solid var(--c-border);
+    border-radius: var(--radius-md);
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    box-shadow: 0 8px 24px rgba(44,36,23,0.1);
+  }
+  .badge-num {
+    font-family: var(--font-serif);
+    font-size: 2.5rem;
+    font-weight: 400;
+    color: var(--c-sage-dark);
+    line-height: 1;
+  }
+  .badge-text {
+    font-size: 0.72rem;
+    color: var(--c-text-mid);
+    line-height: 1.5;
+    letter-spacing: 0.03em;
+  }
+
+  /* ── Link Arrow ───────────────── */
+  .link-arrow {
+    display: inline-block;
+    margin-top: 1.5rem;
+    font-size: 0.82rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--c-sage-dark);
+    font-weight: 500;
+    transition: gap var(--ease), color var(--ease);
+  }
+  .link-arrow:hover { color: var(--c-sage); }
+
+  /* ── Services ────────────────── */
+  .services-header {
+    max-width: 640px;
+    margin-bottom: 3.5rem;
+  }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .service-card h3 {
+    font-size: 1.3rem;
+    margin: 1rem 0 0.75rem;
+  }
+  .service-card p {
+    font-size: 0.92rem;
+    color: var(--c-text-mid);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+  .service-card .link-arrow { margin-top: 0; }
+  .service-card__icon {
+    font-size: 1.4rem;
+    color: var(--c-sage);
+  }
+
+  /* ── Quote ───────────────────── */
+  .quote-section {
+    position: relative;
+    padding: 8rem 0;
+    overflow: hidden;
+  }
+  .quote-section__bg {
+    position: absolute;
+    inset: 0;
+  }
+  .quote-section__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+  }
+  .quote-section__overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(77, 112, 85, 0.82);
+  }
+  .quote-section__content {
+    position: relative;
+    text-align: center;
+  }
+  .quote {
+    max-width: 720px;
+    margin: 0 auto;
+    color: var(--c-white);
+  }
+  .quote p {
+    font-family: var(--font-serif);
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-style: italic;
+    font-weight: 300;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+  }
+  .quote cite {
+    font-size: 0.82rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.7);
+    font-style: normal;
+  }
+
+  /* ── Approach ────────────────── */
+  .approach {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .approach__image {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .approach__img {
+    width: 100%;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    box-shadow: 0 16px 40px rgba(44,36,23,0.12);
+  }
+  .approach__img--offset {
+    margin-top: 3rem;
+    aspect-ratio: 3/4;
+  }
+  .approach__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 2rem;
+  }
+  .approach__tags span {
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    padding: 0.4rem 1rem;
+    border-radius: 100px;
+    border: 1px solid var(--c-border);
+    color: var(--c-text-mid);
+    background: var(--c-bg);
+  }
+
+  /* ── CTA ─────────────────────── */
+  .cta-section__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  .cta-section__inner h2 {
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    margin-bottom: 0.5rem;
+  }
+  .cta-section__inner p {
+    color: var(--c-text-mid);
+    max-width: 480px;
+  }
+
+  /* ── Responsive ──────────────── */
+  @media (max-width: 900px) {
+    .welcome  { grid-template-columns: 1fr; }
+    .welcome__image { order: -1; }
+    .welcome__image-badge { left: 1rem; }
+    .approach { grid-template-columns: 1fr; }
+    .approach__image { order: 1; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .services-grid { grid-template-columns: 1fr; }
+    .cta-section__inner { flex-direction: column; align-items: flex-start; }
+    .hero__actions { flex-direction: column; }
+  }
+</style>
